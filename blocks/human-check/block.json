@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "verena/human-check",
+	"title": "Verena human check",
+	"category": "widgets",
+	"icon": "shield",
+	"description": "Asks the visitor to confirm they are a real person. Put it inside a form and check it with verena_verify_request().",
+	"keywords": [ "captcha", "bot", "spam", "form" ],
+	"textdomain": "verena-presence",
+	"attributes": {
+		"gate": { "type": "string", "default": "" }
+	},
+	"supports": { "html": false, "multiple": false },
+	"editorScript": "file:./editor.js"
+}

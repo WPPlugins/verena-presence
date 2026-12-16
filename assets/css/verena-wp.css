@@ -1,0 +1,9 @@
+.verena-field { margin: 1em 0; max-width: 380px; }
+.verena-field .verena-mount { min-height: 88px; }
+.verena-field .verena-mount:empty { border: 1px dashed rgba(127, 127, 127, .4); border-radius: 8px; cursor: pointer; }
+.verena-field .verena-error { margin: .5em 0 0; color: #b91c1c; font-size: .9em; }
+.verena-field .verena-notice { margin: 0 0 .5em; padding: .5em .75em; border-left: 3px solid #2563eb; background: rgba(37, 99, 235, .06); font-size: .9em; }
+.verena-missing { padding: .5em .75em; border-left: 3px solid #d97706; background: #fffbeb; font-size: .9em; }
+/* The login screen's box is 320px wide. */
+.login form .verena-field { max-width: 100%; margin: 0 0 16px; }
+.verena-field .verena-noscript { margin: .5em 0 0; font-size: .9em; }
